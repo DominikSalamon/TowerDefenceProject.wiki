@@ -1,1 +1,4 @@
-Welcome to the TowerDefenceProject wiki!
+Skład 
+Dominik Salamon
+Bartłomiej Pawlik
+Mikołaj Masłowski
