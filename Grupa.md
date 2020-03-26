@@ -1,7 +1,12 @@
-Skład 
+1. Skład 
+* Dominik Salamon
+* Bartłomiej Pawlik
+* Mikołaj Masłowski
 
-1. Dominik Salamon
+2. Temat pracy: gra typu Tower Defence
 
-2. Bartłomiej Pawlik
+3. Rodzaj aplikacji: moblina
 
-3. Mikołaj Masłowski
+4. Język programowania: Kotlin
+
+
